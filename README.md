@@ -1,5 +1,4 @@
-# fmcg-retail-performance-analysis
-An Excel-based analysis of FMCG retail sales, profitability, customer loyalty and inventory replenishment.
+
 # FMCG Retail Performance & Operations Analysis
 
 An Excel-based data analytics project exploring retail sales performance, profitability, customer loyalty patterns, geographical performance and inventory replenishment across multiple retail locations.
