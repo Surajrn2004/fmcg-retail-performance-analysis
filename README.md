@@ -3,8 +3,6 @@
 
 An Excel-based data analytics project exploring retail sales performance, profitability, customer loyalty patterns, geographical performance and inventory replenishment across multiple retail locations.
 
-![FMCG Dashboard](assets/fmcg_dashboard.png)
-
 ## Project Overview
 
 This project analyzes an Indian FMCG retail dataset containing **100,000 transaction records** from 2024.
@@ -92,6 +90,8 @@ These observations are considered when interpreting the results.
 ## Dashboard Overview
 
 The interactive dashboard provides four KPI cards, six analytical visualizations and three slicers.
+
+https://github.com/Surajrn2004/fmcg-retail-performance-analysis/blob/main/FMCG%20Dashboard.png
 
 ### Key Performance Indicators
 
